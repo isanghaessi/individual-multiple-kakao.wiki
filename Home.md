@@ -1,1 +1,1 @@
-Welcome to the individual-multiple-kakao wiki!
+[네이버 블로그](https://blog.naver.com/isanghae_ssi)
